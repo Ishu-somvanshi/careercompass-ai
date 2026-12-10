@@ -1,0 +1,6 @@
+{
+  "name": "CareerCompass AI",
+  "description": "AI-powered career path guidance and skill gap analyzer for college students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
